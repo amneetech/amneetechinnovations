@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AmneeTech | Addressing Today, Advancing Tomorrow</title>
+       <!-- SEO Meta -->
+       <meta name="description" content="AmneeTech is a technology innovation partner providing Web, Mobile, AI, ML, Research and Cloud solutions.">
+       <meta name="keywords" content="AmneeTech, IT Services, AI ML Company, Web Development, Research Support, Cloud Solutions">
+       <meta name="author" content="AmneeTech">
+   
+       <!-- Open Graph -->
+       <meta property="og:title" content="AmneeTech – Technology Innovation Partner">
+       <meta property="og:description" content="Addressing Today, Advancing Tomorrow with AI, Web, Mobile and Research solutions.">
+       <meta property="og:image" content="assets/logo.png">
+       <meta property="og:type" content="website">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="nav-container">
+     
+
+        <div class="logo">
+            <img src="assets/logo.png" alt="AmneeTech Logo">
+            <div class="logo-text-wrap">
+                <span class="logo-text">AmneeTech</span>
+                <small class="tagline">Addressing Today, Advancing Tomorrow</small>
+            </div>
+        </div>
+
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#pitch" class="nav-link">Pitch Deck</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+         
+        </ul>
+
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">Empowering Innovation Through Technology</h1>
+        <p class="hero-subtitle">
+            Web, Mobile, AI, Research & Cloud solutions tailored for startups,
+            enterprises, and researchers.
+        </p>
+
+        <div class="hero-actions">
+            <button class="btn btn-primary btn-large" onclick="scrollToSection('contact')">
+                Get Free Consultation
+            </button>
+          
+            
+        </div>
+    </div>
+
+    <div class="hero-media">
+        
+        
+        <!-- Pitch Deck Video -->
+   <!-- Pitch Deck Video (Always Visible, Manual Play) -->
+<div class="hero-video" id="heroVideo">
+    <video controls preload="metadata" poster="assets/logo.png">
+        <source src="assets/pitchdeck.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+    </div>
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="services">
+    <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">End-to-end digital & research solutions</p>
+
+        <div class="services-grid">
+            <div class="service-card" id="web">
+                <div class="service-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>Custom-built responsive websites and web applications using latest technologies. We create scalable, fast, and user-friendly digital experiences.</p>
+                <ul class="service-list">
+                    <li>✓ Responsive Design</li>
+                    <li>✓ E-commerce Solutions</li>
+                    <li>✓ CMS Platforms</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon" id="mapp">📱</div>
+                <h3>Mobile Applications</h3>
+                <p>Native and cross-platform mobile applications for iOS and Android. We build intuitive apps that engage users and drive business growth.</p>
+                    <ul class="service-list">
+                        <li>✓ iOS Development</li>
+                        <li>✓ Android Development</li>
+                        <li>✓ Cross-Platform Apps</li>
+                    </ul>
+            </div>
+
+            <div class="service-card" id="ai">
+                <div class="service-icon">🤖</div>
+                <h3>AI & Machine Learning</h3>
+                <p>
+                    End-to-end AI and Machine Learning solutions to enhance automation,
+                    intelligence, and decision-making across business operations.
+                </p>
+                
+                <ul class="service-list">
+                    <li>✓ ML & Deep Learning Models</li>
+                    <li>✓ Computer Vision Solutions</li>
+                    <li>✓ NLP & Chatbots</li>
+                    <li>✓ Data-Driven Insights</li>
+                </ul>
+                
+            </div>
+
+            <div class="service-card" id="research">
+                <div class="service-icon">📚</div>
+                <h3>PhD & Research Support</h3>
+                <p>Expert guidance and technical support for your doctoral research. We help with implementation, data analysis, and publication-ready documentation.</p>
+                <ul class="service-list">
+                    <li>✓ Research Support</li>
+                    <li>✓ Implementation Guidance</li>
+                    <li>✓ Documentation</li>
+                </ul>
+            </div>
+
+            <div class="service-card" id="cd">
+                <div class="service-icon">☁️</div>
+                
+                <h3>Cloud & Infrastructure & DevOps</h3>
+                <p>Secure cloud solutions, server management, and infrastructure setup. We ensure your applications run smoothly and securely.</p>
+                <ul class="service-list">
+                    <li>✓ Cloud Deployment</li>
+                    <li>✓ Server Management</li>
+                    <li>✓ Security Setup</li>
+                </ul>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🧠</div>
+                <h3>IT Consulting</h3>
+                <p>Strategic technology consulting to transform your business. We provide expert advice on digital transformation and technology strategy.</p>
+                <ul class="service-list">
+                    <li>✓ Tech Strategy</li>
+                    <li>✓ Digital Transformation</li>
+                    <li>✓ Business Analysis</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="about">
+       
+    <div class="container about-content">
+        <h2 class="section-title">About AmneeTech</h2>
+        <p>
+            AmneeTech is a technology-driven innovation partner delivering scalable IT,
+            AI, and research solutions for global clients.
+        </p>
+
+        <div class="stats">
+            <div class="stat"><h3>50+</h3><p>Projects</p></div>
+            <div class="stat"><h3>30+</h3><p>Clients</p></div>
+            <div class="stat"><h3>5+</h3><p>Years</p></div>
+        </div>
+    </div>
+    <div class="about-visual">
+        <img src="assets/achievements.png" alt="AmneeTech Achievements">
+    </div>
+ 
+</section>
+<section id="expertise" class="expertise">
+    <div class="container">
+        <h2 class="section-title">Our Expertise</h2>
+        <p class="section-subtitle">
+            A blend of technology, research, and global delivery excellence
+        </p>
+
+        <div class="expertise-visual">
+            <img src="assets/expertise.png" alt="AmneeTech Expertise">
+        </div>
+    </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews" class="reviews">
+    <div class="container">
+        <h2 class="section-title">Client Reviews</h2>
+        <p class="section-subtitle">What our clients say about AmneeTech</p>
+
+        <!-- Review Form -->
+        <<form class="review-form" id="reviewForm">
+            <input type="text" id="reviewName" placeholder="Your Name *" required>
+            <input type="email" id="reviewEmail" placeholder="Your Email *" required>
+          
+            <select id="reviewRating" required>
+              <option value="">Rating *</option>
+              <option value="5">★★★★★ Excellent</option>
+              <option value="4">★★★★☆ Very Good</option>
+              <option value="3">★★★☆☆ Good</option>
+              <option value="2">★★☆☆☆ Fair</option>
+              <option value="1">★☆☆☆☆ Poor</option>
+            </select>
+          
+            <textarea id="reviewMessage" rows="4" placeholder="Write your review *" required></textarea>
+          
+            <button type="submit" class="btn-primary">Submit Review</button>
+            <div id="reviewMsg"></div>
+          </form>
+          
+
+        <!-- Reviews Display -->
+        <div class="reviews-grid" id="reviewsGrid"></div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2 class="section-title">Let’s Build Something Great</h2>
+        <form class="enquiry-form" id="enquiryForm">
+            <input type="text" name="name" placeholder="Full Name *" required>
+            <input type="email" name="email" placeholder="Email *" required>
+            <textarea name="message" rows="4" placeholder="Your requirements *" required></textarea>
+            <button type="submit" class="btn btn-primary btn-large">Submit</button>
+            <div id="formMessage" class="form-message"></div>
+        </form>
+    </div>
+</section>
+
+ <!-- Footer -->
+ <footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Amneetech</h4>
+                <p>Innovating your future with cutting-edge technology solutions.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Web Development</a></li>
+                    <li><a href="#services">Mobile Apps</a></li>
+                    <li><a href="#services">Research Papers</a></li>
+                    <li><a href="#services">IT Consulting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/amneetechinnovations-amneetech-3210003a3"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-icon">
+                       LinkedIn
+                    </a>
+                
+                    <a href="https://x.com/amneetech"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-icon">
+                       Twitter
+                    </a>
+                
+                    <a href="https://github.com/amneetech"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="social-icon">
+                       GitHub
+                    </a>
+                    <a href="https://www.instagram.com/amneetech/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-icon">
+                    Instagram
+                 </a>
+                </div>
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Amneetech. All rights reserved. | <a href="#">Privacy Policy</a></p>
+        </div>
+    </div>
+</footer>
+
+
+<script src="home.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("jb4YaNEHINy2yT88n");
+  })();
+</script>
+
+</body>
+</html>
